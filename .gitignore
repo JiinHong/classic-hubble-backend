@@ -35,3 +35,26 @@ out/
 
 ### VS Code ###
 .vscode/
+
+### 환경 변수들 ###
+.env
+.env.*
+!.env.example
+
+### 스프링 로컬 설정 파일 ###
+application-local.*
+application-secret.*
+application-secrets.*
+
+### 로그파일
+logs/
+*.log
+
+### 보안 관련 파일
+*.pem
+*.key
+*.p12
+*.jks
+
+### Mac 운영체제 관련 파일
+.DS_Store
